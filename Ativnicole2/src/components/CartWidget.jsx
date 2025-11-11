@@ -1,28 +1,12 @@
-import { Link } from "react-router-dom";
+import { useCart } from "../context/CartContext";
 
-function CartWidget() {
+export default function CartWidget() {
+  const { totalItems } = useCart();
+
   return (
-    <Link to="/cart" style={styles.button}>
-      🛒 Carrinho <span style={styles.count}>5</span>
-    </Link>
+    <div className="flex items-center gap-2">
+      <span role="img" aria-label="cart">🛒</span>
+      <span>{totalItems()}</span>
+    </div>
   );
 }
-
-const styles = {
-  button: {
-    backgroundColor: "#fff",
-    color: "#4b6cb7",
-    border: "2px solid #4b6cb7",
-    borderRadius: "8px",
-    padding: "5px 10px",
-    cursor: "pointer",
-    fontWeight: "bold",
-    textDecoration: "none" // para tirar o sublinhado do link
-  },
-  count: {
-    marginLeft: "6px",
-    color: "#4b6cb7"
-  }
-};
-
-export default CartWidget;

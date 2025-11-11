@@ -40,3 +40,16 @@
 .read-the-docs {
   color: #888;
 }
+.btn-outline-pink {
+  color: #e83e8c;
+  border-color: #e83e8c;
+}
+
+.btn-outline-pink:hover {
+  background-color: #e83e8c;
+  color: white;
+}
+
+.text-pink {
+  color: #e83e8c;
+}
